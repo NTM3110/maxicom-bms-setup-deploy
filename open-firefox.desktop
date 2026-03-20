@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Open Firefox Localhost
+Exec=/usr/bin/firefox --kiosk http://localhost:80
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+Comment=Open Firefox to localhost on startup

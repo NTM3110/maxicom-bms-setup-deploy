@@ -1,0 +1,12 @@
+[Unit]
+Description=Open Firefox at Startup
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/firefox --kiosk http://localhost:80
+Restart=on-failure
+Environment=DISPLAY=:0
+
+[Install]
+WantedBy=default.target
